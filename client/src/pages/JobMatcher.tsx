@@ -1,9 +1,18 @@
 import { useRef, useState } from "react";
 import type { Job } from "../types";
 import axios from "axios";
-import { toBase64 } from "../utils";
+import { matchBg, matchColor, toBase64 } from "../utils";
 import { server } from "../main";
-import { AlertCircle, Briefcase, FileText, Loader2, Plus, Upload, X } from "lucide-react";
+import {
+  AlertCircle,
+  Briefcase,
+  ChevronRight,
+  FileText,
+  Loader2,
+  Plus,
+  Upload,
+  X,
+} from "lucide-react";
 
 interface Result {
   jobs: Job[];
@@ -211,9 +220,73 @@ const JobMatcher = () => {
         {loading && (
           <div className="flex flex-col items-center justify-center py-20 gap-4">
             <Loader2 size={36} className="text-indigo-400 animate-spin" />
-            <p className="text-white/40 text-sm">
-              Finding your best jobs...
-            </p>
+            <p className="text-white/40 text-sm">Finding best job matches...</p>
+          </div>
+        )}
+
+        {result && !loading && (
+          <div className="flex flex-col gap-4">
+            <div className="glass-card p-5">
+              <p className="text-xs text-white/30 uppercase tracking-widest mb-2">
+                Summary
+              </p>
+              <p className="text-sm text-white/60 leading-relaxed">
+                {result.summary}
+              </p>
+            </div>
+
+            {result.jobs.map((job, i) => (
+              <div
+                key={i}
+                className={`glass-card p-6 flex flex-col gap-4 border ${matchBg(
+                  job.matchScore,
+                )}`}
+              >
+                <div className="flex items-start justify-between gap-3 flex-wrap">
+                  <div>
+                    <h3 className="font-bold text-white">{job.title}</h3>
+                    <p className="text-white/45 text-sm mt-0.5">
+                      {job.company} • {job.location} • {job.type}
+                    </p>
+                  </div>
+
+                  <span
+                    className={`text-2xl font-black shrink-0 ${matchColor(
+                      job.matchScore,
+                    )}`}
+                  >
+                    {job.matchScore}%
+                  </span>
+                </div>
+
+                <div className="flex flex-wrap gap-2">
+                  {job.skills.map((s) => (
+                    <span key={s} className="feature-pill">
+                      {s}
+                    </span>
+                  ))}
+                </div>
+
+                <div className="divider-subtle" />
+
+                <div className="flex flex-col gap-2">
+                  <p className="text-xs text-white/30 uppercase tracking-widest">
+                    Why you match
+                  </p>
+                  <p className="text-sm text-white/55 leading-relaxed">
+                    {job.whyMatch}
+                  </p>
+                </div>
+
+                <div className="flex items-start gap-2 text-sm text-white/60 bg-white/4 rounded-xl p-3">
+                  <ChevronRight
+                    size={14}
+                    className="text-indigo-400 shrink-0 mt-0.5"
+                  />
+                  {job.applyTip}
+                </div>
+              </div>
+            ))}
           </div>
         )}
       </div>
