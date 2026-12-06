@@ -10,6 +10,7 @@ import PublicRoutes from "./components/PublicRoutes";
 import ProtectedRoutes from "./components/ProtectedRoutes";
 import Analyze from "./pages/Analyze";
 import JobMatcher from "./pages/JobMatcher";
+import InterviewPrep from "./pages/InterviewPrep";
 
 const App = () => {
   const { loading } = useAppData();
@@ -30,6 +31,7 @@ const App = () => {
           <Route path="/account" element={<Account />} />
           <Route path="/analyze" element={<Analyze />} />
           <Route path="/jobmatcher" element={<JobMatcher />} />
+          <Route path="/interviewprep" element={<InterviewPrep />} />
         </Route>
       </Routes>
       <Footer />
