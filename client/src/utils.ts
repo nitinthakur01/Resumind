@@ -68,7 +68,7 @@ export const Features = [
     icon: ScanText,
     color: "from-indigo-500 to-violet-500",
     glow: "shadow-indigo-500/20",
-    title: "AI Resume Analyser",
+    title: "Resume Analyser",
     desc: "Upload your resume and get an instant ATS compatibility score. Our AI pinpoints strengths, weaknesses, missing keywords, and formatting issues so you can fix them before recruiters even see it.",
     bullets: [
       "ATS score out of 100",
@@ -81,7 +81,7 @@ export const Features = [
     icon: Briefcase,
     color: "from-emerald-500 to-teal-400",
     glow: "shadow-emerald-500/20",
-    title: "Smart Job Matcher",
+    title: "Job Matcher",
     desc: "After analysing your resume, CareerAI matches you with roles that actually fit your skills and experience — no more applying blindly and wondering why you hear nothing back.",
     bullets: [
       "Personalised job recommendations",
@@ -94,7 +94,7 @@ export const Features = [
     icon: FileEdit,
     color: "from-pink-500 to-rose-400",
     glow: "shadow-pink-500/20",
-    title: "AI Resume Creator",
+    title: "Resume Builder",
     desc: "Answer a few questions about your experience and goals. Our AI crafts a recruiter-ready, ATS-optimised resume tailored to the roles you're targeting.",
     bullets: [
       "Auto-generated content",
