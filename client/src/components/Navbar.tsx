@@ -11,7 +11,11 @@ const Navbar = () => {
   return (
     <nav className="fixed top-0 inset-x-0 z-50 flex items-center justify-between px-6 md:px-12 py-4 border-b border-white/[0.07] bg-[#080b14]/85 backdrop-blur-2xl shadow-lg shadow-black/10">
 
-      <Link to={"/"} className="flex items-center gap-2.5">
+      <Link
+        to={"/"}
+        onClick={() => setOpen(false)}
+        className="flex items-center gap-2.5"
+      >
         <div className="w-9 h-9 rounded-xl bg-linear-to-br from-indigo-500 to-violet-600 flex justify-center items-center shadow-lg shadow-indigo-500/25">
           <span className="text-white text-lg font-bold">R</span>
         </div>
@@ -31,16 +35,10 @@ const Navbar = () => {
         <Link to={"/jobmatcher"} className="hover:text-indigo-300 transition-colors duration-300">
           JobMatcher
         </Link>
-        <Link
-          to={"/resumebuilder"}
-          className="hover:text-indigo-300 transition-colors duration-300"
-        >
+        <Link to={"/resumebuilder"} className="hover:text-indigo-300 transition-colors duration-300">
           ResumeBuilder
         </Link>
-        <Link
-          to={"/interviewprep"}
-          className="hover:text-indigo-300 transition-colors duration-300"
-        >
+        <Link to={"/interviewprep"} className="hover:text-indigo-300 transition-colors duration-300">
           InterviewPrep
         </Link>
       </div>
@@ -88,23 +86,33 @@ const Navbar = () => {
       {open && (
         <div className="absolute top-full inset-x-0 bg-[#080b14]/95 backdrop-blur-2xl border-b border-white/[0.07] flex flex-col gap-4 px-6 py-6 md:hidden shadow-2xl shadow-black/30">
 
-          <Link to={"/analyze"} className="text-white/55 hover:text-indigo-300 transition-colors py-2">
+          <Link
+            to={"/analyze"}
+            onClick={() => setOpen(false)}
+            className="text-white/55 hover:text-indigo-300 transition-colors py-2"
+          >
             ResumeAnalyzer
           </Link>
+
           <Link
             to={"/jobmatcher"}
+            onClick={() => setOpen(false)}
             className="text-white/55 hover:text-indigo-300 transition-colors py-2"
           >
             JobMatcher
           </Link>
+
           <Link
             to={"/resumebuilder"}
+            onClick={() => setOpen(false)}
             className="text-white/55 hover:text-indigo-300 transition-colors py-2"
           >
             ResumeBuilder
           </Link>
+
           <Link
             to={"/interviewprep"}
+            onClick={() => setOpen(false)}
             className="text-white/55 hover:text-indigo-300 transition-colors py-2"
           >
             InterviewPrep
@@ -113,6 +121,7 @@ const Navbar = () => {
           {isAuth ? (
             <Link
               to={"/account"}
+              onClick={() => setOpen(false)}
               className="flex items-center gap-3 border-t border-white/10 pt-5 hover:opacity-80 transition-opacity"
             >
               <img
@@ -128,12 +137,15 @@ const Navbar = () => {
             <>
               <Link
                 to={"/login"}
+                onClick={() => setOpen(false)}
                 className="text-sm text-white/50 hover:text-white transition-colors py-2"
               >
                 Sign in
               </Link>
+
               <Link
                 to={"/login"}
+                onClick={() => setOpen(false)}
                 className="bg-linear-to-br from-indigo-500 to-violet-600 text-white text-sm font-semibold text-center px-5 py-3 rounded-xl shadow-lg shadow-indigo-500/20"
               >
                 Get Started Free
