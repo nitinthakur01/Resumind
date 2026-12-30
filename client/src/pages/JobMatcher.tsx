@@ -90,6 +90,14 @@ const JobMatcher = () => {
   return (
     <div className="bg-page min-h-screen pt-20 px-4 md:px-8 pb-12">
       <div className="max-w-3xl mx-auto flex flex-col gap-4">
+        <div className="text-center m-4">
+          <h1 className="text-3xl md:text-4xl font-black text-white tracking-tight">
+            Find Your <span className="text-indigo-400">Match Jobs</span>
+          </h1>
+          <p className="text-white/40 text-sm mt-2">
+            Get your match jobs here and get ready to step up in your career
+          </p>
+        </div>
         <div className="glass-card p-1.5 flex gap-1.5">
           {(["manual", "resume"] as const).map((m) => (
             <button
