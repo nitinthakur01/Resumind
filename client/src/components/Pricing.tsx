@@ -192,12 +192,10 @@ const Pricing = () => {
       id="pricing"
       className="relative overflow-hidden py-24 px-5 sm:px-8 lg:px-12"
     >
-      {/* Background effects */}
       <div className="absolute top-20 left-1/2 -translate-x-1/2 w-125 h-87.5 bg-indigo-600/10 blur-[130px] rounded-full pointer-events-none" />
       <div className="absolute bottom-0 right-0 w-75 h-75 bg-violet-600/10 blur-[120px] rounded-full pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto">
-        {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-indigo-400/20 bg-indigo-500/10 text-indigo-300 text-xs font-semibold tracking-wide mb-6">
             <Sparkles size={14} />
@@ -225,7 +223,6 @@ const Pricing = () => {
           </div>
         </div>
 
-        {/* Pricing cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 items-stretch">
           {plans.map((plan, index) => {
             const Icon = icons[index] || Sparkles;
@@ -239,7 +236,6 @@ const Pricing = () => {
                     : "bg-white/2.5 border-white/8 hover:border-white/20 hover:bg-white/4"
                 }`}
               >
-                {/* Popular badge */}
                 {plan.badge && (
                   <div className="absolute -top-3 left-1/2 -translate-x-1/2">
                     <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-linear-to-r from-indigo-500 to-violet-500 text-white text-[10px] font-bold uppercase tracking-wider shadow-lg shadow-indigo-500/20 whitespace-nowrap">
@@ -249,7 +245,6 @@ const Pricing = () => {
                   </div>
                 )}
 
-                {/* Plan icon */}
                 <div
                   className={`w-12 h-12 rounded-2xl flex items-center justify-center mb-6 ${
                     plan.highlight
@@ -260,7 +255,6 @@ const Pricing = () => {
                   <Icon size={22} />
                 </div>
 
-                {/* Plan details */}
                 <div className="mb-6">
                   <p className="text-xs uppercase tracking-[0.2em] font-bold text-white/40 mb-3">
                     {plan.name} PLAN
@@ -288,7 +282,6 @@ const Pricing = () => {
 
                 <div className="h-px bg-white/8 mb-6" />
 
-                {/* Features */}
                 <div className="flex flex-col gap-4 mb-9">
                   <p className="text-xs font-bold uppercase tracking-widest text-white/35">
                     What's included
@@ -313,7 +306,6 @@ const Pricing = () => {
                   ))}
                 </div>
 
-                {/* CTA */}
                 <div className="mt-auto">
                   <PlanCTA plan={plan} highlight={plan.highlight} />
 
@@ -327,7 +319,6 @@ const Pricing = () => {
           })}
         </div>
 
-        {/* Bottom trust section */}
         <div className="mt-16 flex flex-wrap justify-center items-center gap-x-8 gap-y-4 text-xs text-white/35">
           <span className="flex items-center gap-2">
             <Check size={14} className="text-emerald-400" />

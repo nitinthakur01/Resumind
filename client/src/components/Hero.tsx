@@ -20,7 +20,6 @@ function Hero() {
   return (
     <section className="relative isolate overflow-hidden px-6 pt-32 pb-24 lg:pt-32 lg:pb-32">
 
-      {/* Background */}
       <div className="absolute inset-0 -z-10 overflow-hidden pointer-events-none">
         <div className="absolute -top-48 left-1/2 h-137.5 w-137.5 -translate-x-1/2 rounded-full bg-indigo-600/20 blur-[120px]" />
         <div className="absolute bottom-0 right-0 h-87.5 w-87.5 rounded-full bg-emerald-500/10 blur-[110px]" />
@@ -29,7 +28,6 @@ function Hero() {
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2">
 
-        {/* Left content */}
         <div className="text-center lg:text-left">
 
           <div className="mb- inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/6 px-4 py-2 text-xs font-semibold tracking-wider text-emerald-300">
@@ -55,7 +53,6 @@ function Hero() {
             for interviews with the power of AI.
           </p>
 
-          {/* Buttons */}
           <div className="flex flex-col items-center justify-center gap-4 sm:flex-row lg:justify-start">
 
             <Link
@@ -79,7 +76,6 @@ function Hero() {
 
           </div>
 
-          {/* Features */}
           <div className="mt-10 flex flex-wrap justify-center gap-x-6 gap-y-3 text-xs text-white/40 lg:justify-start">
             {["AI Resume Analysis", "ATS Optimization", "Smart Job Matching"].map(
               (item) => (
@@ -93,10 +89,8 @@ function Hero() {
 
         </div>
 
-        {/* Right dashboard */}
         <div className="relative mx-auto w-full max-w-lg">
 
-          {/* Dashboard */}
           <div className="relative rounded-3xl border border-white/10 bg-[#11131f]/90 p-6 shadow-2xl shadow-indigo-950/40 backdrop-blur-2xl sm:p-8">
 
             <div className="mb-8 flex items-center justify-between">
@@ -114,7 +108,6 @@ function Hero() {
               </div>
             </div>
 
-            {/* ATS score */}
             <div className="mb-5 flex items-center gap-6 rounded-2xl border border-white/5 bg-white/[0.035] p-5">
 
               <div className="relative h-24 w-24 shrink-0">
@@ -166,7 +159,6 @@ function Hero() {
               </div>
             </div>
 
-            {/* Analysis details */}
             <div className="space-y-5">
 
               <div className="flex items-center justify-between">
@@ -211,7 +203,6 @@ function Hero() {
 
             </div>
 
-            {/* Bottom message */}
             <div className="mt-7 flex items-center gap-3 rounded-xl border border-indigo-400/10 bg-linear-to-r from-indigo-500/10 to-emerald-500/10 p-4">
               <Sparkles size={18} className="shrink-0 text-indigo-300" />
               <p className="text-xs leading-relaxed text-white/50">
@@ -221,7 +212,6 @@ function Hero() {
 
           </div>
 
-          {/* Floating AI badge */}
           <div className="absolute -left-5 top-24 hidden items-center gap-3 rounded-xl border border-white/10 bg-[#191b2a] p-3 shadow-xl sm:flex">
             <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-400/10 text-emerald-400">
               <Zap size={17} />
@@ -232,7 +222,6 @@ function Hero() {
             </div>
           </div>
 
-          {/* Floating opportunity badge */}
           <div className="absolute -right-4 bottom-20 hidden items-center gap-3 rounded-xl border border-white/10 bg-[#191b2a] p-3 shadow-xl sm:flex">
             <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-400/10 text-indigo-400">
               <Target size={17} />
