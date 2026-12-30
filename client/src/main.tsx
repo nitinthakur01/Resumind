@@ -5,7 +5,7 @@ import App from "./App.tsx";
 import { AppProvider } from "./contexts/AppContexts.tsx";
 import { GoogleOAuthProvider } from "@react-oauth/google";
 
-export const server = "http://localhost:5000";
+export const server = "https://resumind-server.onrender.com";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
